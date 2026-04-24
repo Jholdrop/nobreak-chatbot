@@ -1,0 +1,4 @@
+object_id,descricao,status
+OBJ-UPS-001,Chave fisica do laboratorio,ativo
+OBJ-UPS-002,Cartao tecnico de manutencao,ativo
+OBJ-UPS-999,Objeto revogado de teste,inativo

@@ -1,0 +1,7 @@
+id,categoria,codigo_alarme,mensagem,descricao,causa_provavel,solucao,capitulo_manual
+ALM-001,alarme,AL001,Battery Low,Indica que a tensao do banco de baterias esta abaixo do limite configurado,Descarga prolongada ou falha no carregador,Verificar energia de entrada carregador e autonomia das baterias,5.5 Alarm List
+ALM-002,alarme,AL002,Over Temperature,Indica temperatura interna acima da faixa segura,Ventilacao insuficiente filtro obstruido ou falha de ventilador,Inspecionar ventilacao limpar filtros e verificar fans,5.5 Alarm List
+ALM-003,prompt,,Rectifier not ready,A janela de prompt informa que o retificador ainda nao esta pronto para operacao,Sequencia de inicializacao incompleta ou falha de entrada AC,Aguardar inicializacao e validar entrada AC e retificador,5.4 Prompt Window
+MEN-001,menu,,Output Voltage,Item de menu que exibe ou permite consultar a tensao de saida do nobreak,Consulta operacional ou ajuste conforme nivel de acesso,Validar o valor exibido antes de alterar qualquer parametro,5.3 Detailed Description Of Menu Items
+MEN-002,menu,,Battery Test,Item do menu usado para iniciar ou acompanhar teste de baterias,Rotina de manutencao preventiva,Executar somente com condicoes operacionais adequadas e registrar resultados,5.3 Detailed Description Of Menu Items
+ALM-004,alarme,AL015,Inverter Fault,Indica falha funcional no inversor,Falha eletrica interna sobrecarga ou componente danificado,Acionar equipe tecnica verificar historico e retirar carga critica se necessario,5.5 Alarm List
